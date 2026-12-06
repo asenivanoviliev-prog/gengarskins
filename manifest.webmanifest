@@ -1,0 +1,18 @@
+{
+  "name": "GENGARSKINS",
+  "short_name": "GENGARSKINS",
+  "description": "Premium CS2 skin marketplace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07050d",
+  "theme_color": "#0b0612",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/Messenger_creation_F05DA29D-8D62-4BE7-A668-675C0968E0E7.jpeg",
+      "sizes": "1254x1254",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
